@@ -1,0 +1,10 @@
+bin/
+obj/
+tests/bin/
+tests/obj/
+Release-*/
+Package*/
+*.dll
+*.pdb
+*.zip
+*.user

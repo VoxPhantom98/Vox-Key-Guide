@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <AssemblyName>Vox.KeyGuide</AssemblyName>
+    <Version>0.3.4</Version>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <SPTDirectory Condition="'$(SPTDirectory)' == ''">D:\Tarkov server 5.0</SPTDirectory>
+    <Bep>$(SPTDirectory)\BepInEx</Bep>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="src\*.cs" />
+    <Reference Include="$(Bep)\interop\Sirenix*.dll" Private="false" />
+    <Reference Include="$(Bep)\core\BepInEx*.dll;$(Bep)\core\0Harmony.dll;$(Bep)\core\Il2CppInterop.Runtime.dll;$(Bep)\interop\Unity*.dll;$(Bep)\interop\Assembly-CSharp.dll;$(Bep)\interop\Il2Cpp*.dll;$(Bep)\interop\Comfort*.dll;$(Bep)\interop\Diz.Binding.dll;$(Bep)\interop\CoreServices.dll;$(Bep)\interop\ItemComponent.Types.dll;$(Bep)\interop\ItemTemplate.Types.dll;$(Bep)\interop\PlayerEnums.dll" Private="false" />
+  </ItemGroup>
+</Project>
+
