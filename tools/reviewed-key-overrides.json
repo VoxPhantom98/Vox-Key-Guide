@@ -1,0 +1,81 @@
+[
+  {
+    "quests":["6ac3bc49f3f4480654003d7a"],
+    "source":"https://consolepcgaming.com/escape-from-tarkov-hidden-route-quest-guide/",
+    "groups":[{"keys":["5c94bbff86f7747ee735c08f"],"purpose":"entry","requirement":"entry","optional":true,"note":"Factory-to-Lab transit: take the card if using the passage. The quest itself only requires locating the transit."}]
+  },
+  {
+    "quests":["6aba7df2bb9829de330494c7","6abd0ff5d383d797d602d6c4","6abd18fed383d797d602d6c9"],
+    "source":"https://tarkov.aquapado.com/guide/en/event/",
+    "groups":[{"keys":["6ad5f141e8c146f24d0ea9b6","6ad5f06c0d239d9ef60e7670"],"purpose":"extract","requirement":"extraction","optional":false,"note":"Infected Lab: find Car keys for Parking or the Collector map for Sewage Conduit during the raid."}]
+  },
+  {
+    "quests":["5979eee086f774311955e614"],
+    "replaceAccess":true,
+    "groups":[{"keys":["593aa4be86f77457f56379f8"],"purpose":"access","requirement":"required","optional":false,"note":"Customs: dorm room 303. This SPT version uses the golden_zibbo_303 plant zone, not the old trailer-park objective."}]
+  },
+  {
+    "quests": ["657315e4a6af4ab4b50f3459"],
+    "groups": [{"keys":["658199aa38c79576a2569e13"],"purpose":"access","requirement":"reference","optional":false,"note":"Ground Zero: scientist's office in the TerraGroup building. Check the office access route."}]
+  },
+  {
+    "quests": ["639670029113f06a7c3b2377"],
+    "groups": [{"keys":["5c1e2a1e86f77431ea0ea84c"],"purpose":"access","requirement":"required","optional":false,"note":"The Lab: manager's office; access to the secured tape objective."}]
+  },
+  {
+    "quests": ["6a88255e8636c03a2d09ba37"],
+    "groups": [
+      {"keys":["5780cf7f2459777de4559322"],"purpose":"access","requirement":"required","optional":false,"note":"Customs: dorm room 314; stash the Blue Folders."},
+      {"keys":["63a3a93f8a56922e82001f5d","64ccc25f95763a1ae376e447"],"purpose":"access","requirement":"required","optional":false,"note":"Streets: choose a marked room for the stash objective."},
+      {"keys":["5d80c60f86f77440373c4ece","5d80c62a86f7744036212b3f","5ede7a8229445733cb4c18e2"],"purpose":"access","requirement":"required","optional":false,"note":"Reserve: choose a marked room for the stash objective."}
+    ]
+  },
+  {
+    "quests":["6abb7e59dcebb0efbc0fda7b"],
+    "groups":[{"keys":["591382d986f774465a6413a7"],"purpose":"access","requirement":"required","optional":false,"note":"Customs: room 105 in the two-story dorm; stash the vaccine shipment."}]
+  },
+  {
+    "quests":["68f0f54d0a378517c900226e"],
+    "groups":[{"keys":["59136e1e86f774432f15d133"],"purpose":"access","requirement":"required","optional":false,"note":"Accidental Witness: Kozlov's room in the two-story dorm on Customs."}]
+  },
+  {
+    "quests":["68f0f55b6310272fc402e2dc"],
+    "groups":[{"keys":["68e95f4fa4a577e907015787"],"purpose":"access","requirement":"required","optional":false,"note":"Accidental Witness: investigate Reshala's bunkhouse on Customs."}]
+  },
+  {
+    "quests":["68f0f5516871d33422038cd2"],
+    "groups":[{"keys":["68e960db934bf7b02d005dab"],"purpose":"access","requirement":"required","optional":false,"note":"Accidental Witness: Skier's accomplice's apartment in Zmeisky 3 on Streets."}]
+  },
+  {
+    "quests":["67b892bd55eaf7b06d011436"],
+    "groups":[{"keys":["68e63b56ad8cba49190ea529"],"purpose":"access","requirement":"required","optional":false,"note":"Blue Fire: search the Rus Post vehicle on Streets."}]
+  },
+  {
+    "quests":["68588eca1d2ea426e9085c29"],
+    "groups":[{"keys":["68e96180901b9b10270f1eed"],"purpose":"access","requirement":"required","optional":false,"note":"They Are Already Here: investigate the cult victim's apartment on Streets."}]
+  },
+  {
+    "quests":["67ced01bc23108bd9e031725"],
+    "groups":[
+      {"keys":["67ee7680562d5057e60ccc3a"],"purpose":"access","requirement":"required","optional":false,"note":"The Unheard: enter the corporate apartment at Cardinal on Streets."},
+      {"keys":["68c14b734a7e0bada00f8fd4"],"purpose":"access","requirement":"required","optional":false,"note":"The Unheard: use the working green card for A.P.'s apartment lock."}
+    ]
+  },
+  {
+    "quests":["67bca04f21692c74e700bc72"],
+    "groups":[{"keys":["68e95d71a3d110355b03e529"],"purpose":"access","requirement":"required","optional":false,"note":"The Ticket: collect the encryption device from Elektronik's location on Streets."}]
+  },
+  {
+    "quests":["68da33fe00868edcb6025ac4"],
+    "removeKeys":["67c033fd0610e91bea056998","67c04a6f9152fbdfa306cc66","67c04dac9320f644db06f45c"],
+    "groups":[{"keys":["67c033fd0610e91bea056998","67c04a6f9152fbdfa306cc66","67c04dac9320f644db06f45c"],"purpose":"access","requirement":"route","optional":false,"note":"Terminal entry: bring the card for the ending route you selected; these are alternatives."}]
+  },
+  {
+    "quests":["67c9877aff0329206209cb67","67c08f0268e50a07b10d25a6","67c862bd9f9b7ef9090651d8"],
+    "groups":[
+      {"keys":["68a4b745b63e97cc5a056a07"],"purpose":"access","requirement":"optional","optional":true,"note":"Terminal: optional armory route to recover confiscated equipment."},
+      {"keys":["6866ad3853330f9b83064cf9"],"purpose":"access","requirement":"optional","optional":true,"note":"Terminal: service passage to the loading zone, if taking that escape route."},
+      {"keys":["6866adbe09b973bf45094339"],"purpose":"access","requirement":"optional","optional":true,"note":"Terminal: gate toward the pier, if taking that escape route."}
+    ]
+  }
+]
