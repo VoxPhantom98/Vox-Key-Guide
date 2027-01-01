@@ -1,0 +1,1590 @@
+{
+  "5448ba0b4bdc2d02308b456c": {
+    "maps": [
+      "Factory"
+    ],
+    "location": "Exits and offices"
+  },
+  "5672c92d4bdc2d180f8b4567": {
+    "maps": [
+      "Customs"
+    ],
+    "location": "Three-story dorms"
+  },
+  "5780cda02459777b272ede61": {
+    "maps": [
+      "Customs"
+    ],
+    "location": "Three-story dorms"
+  },
+  "5780cf692459777de4559321": {
+    "maps": [
+      "Customs"
+    ],
+    "location": "Three-story dorms"
+  },
+  "5780cf722459777a5108b9a1": {
+    "maps": [
+      "Customs"
+    ],
+    "location": "Three-story dorms"
+  },
+  "5780cf7f2459777de4559322": {
+    "maps": [
+      "Customs"
+    ],
+    "location": "Three-story dorms"
+  },
+  "5780cf942459777df90dcb72": {
+    "maps": [
+      "Customs"
+    ],
+    "location": "Three-story dorms"
+  },
+  "5780cf9e2459777df90dcb73": {
+    "maps": [
+      "Customs"
+    ],
+    "location": "Three-story dorms"
+  },
+  "5780cfa52459777dfb276eb1": {
+    "maps": [
+      "Customs"
+    ],
+    "location": "Three-story dorms"
+  },
+  "5780d0532459777a5108b9a2": {
+    "maps": [
+      "Customs"
+    ],
+    "location": "Paradigm warehouse"
+  },
+  "5780d0652459777df90dcb74": {
+    "maps": [
+      "Customs"
+    ],
+    "location": "Gas station"
+  },
+  "5780d07a2459777de4559324": {
+    "maps": [
+      "Customs"
+    ],
+    "location": "Trailer park"
+  },
+  "57a349b2245977762b199ec7": {
+    "maps": [
+      "Customs"
+    ],
+    "location": "No lock"
+  },
+  "5913611c86f77479e0084092": {
+    "maps": [
+      "Customs"
+    ],
+    "location": "Trailer park"
+  },
+  "5913651986f774432f15d132": {
+    "maps": [
+      "Customs"
+    ],
+    "location": "No lock"
+  },
+  "59136a4486f774447a1ed172": {
+    "maps": [
+      "Customs"
+    ],
+    "location": "Two-story dorms"
+  },
+  "59136e1e86f774432f15d133": {
+    "maps": [
+      "Customs"
+    ],
+    "location": "Two-story dorms"
+  },
+  "59136f6f86f774447a1ed173": {
+    "maps": [
+      "Customs"
+    ],
+    "location": "Dorms yard"
+  },
+  "591382d986f774465a6413a7": {
+    "maps": [
+      "Customs"
+    ],
+    "location": "Two-story dorms"
+  },
+  "591383f186f7744a4c5edcf3": {
+    "maps": [
+      "Customs"
+    ],
+    "location": "Two-story dorms"
+  },
+  "5913877a86f774432f15d444": {
+    "maps": [
+      "Customs"
+    ],
+    "location": "Gas station"
+  },
+  "5913915886f774123603c392": {
+    "maps": [
+      "Customs"
+    ],
+    "location": "Military checkpoint"
+  },
+  "5914578086f774123569ffa4": {
+    "maps": [
+      "Customs"
+    ],
+    "location": "Three-story dorms"
+  },
+  "59148c8a86f774197930e983": {
+    "maps": [
+      "Customs"
+    ],
+    "location": "Three-story dorms"
+  },
+  "59148f8286f7741b951ea113": {
+    "maps": [],
+    "location": "No lock"
+  },
+  "591ae8f986f77406f854be45": {
+    "maps": [],
+    "location": "No lock"
+  },
+  "591afe0186f77431bd616a11": {
+    "maps": [
+      "Woods"
+    ],
+    "location": "ZB-014 bunker"
+  },
+  "5937ee6486f77408994ba448": {
+    "maps": [
+      "Customs"
+    ],
+    "location": "Construction site"
+  },
+  "5938144586f77473c2087145": {
+    "maps": [
+      "Customs"
+    ],
+    "location": "Bus depot"
+  },
+  "5938504186f7740991483f30": {
+    "maps": [
+      "Customs"
+    ],
+    "location": "Three-story dorms"
+  },
+  "593858c486f774253a24cb52": {
+    "maps": [
+      "Customs"
+    ],
+    "location": "No lock"
+  },
+  "5938603e86f77435642354f4": {
+    "maps": [
+      "Customs"
+    ],
+    "location": "Two-story dorms"
+  },
+  "59387a4986f77401cc236e62": {
+    "maps": [
+      "Customs"
+    ],
+    "location": "Two-story dorms"
+  },
+  "5938994586f774523a425196": {
+    "maps": [
+      "Customs"
+    ],
+    "location": "Three-story dorms"
+  },
+  "593962ca86f774068014d9af": {
+    "maps": [
+      "Customs"
+    ],
+    "location": "Crane yard"
+  },
+  "593aa4be86f77457f56379f8": {
+    "maps": [
+      "Customs"
+    ],
+    "location": "Three-story dorms"
+  },
+  "5a0dc45586f7742f6b0b73e3": {
+    "maps": [
+      "Shoreline"
+    ],
+    "location": "Resort, west wing"
+  },
+  "5a0dc95c86f77452440fc675": {
+    "maps": [
+      "Shoreline"
+    ],
+    "location": "Resort, west wing"
+  },
+  "5a0ea64786f7741707720468": {
+    "maps": [
+      "Shoreline"
+    ],
+    "location": "Resort, east wing"
+  },
+  "5a0ea69f86f7741cd5406619": {
+    "maps": [
+      "Shoreline"
+    ],
+    "location": "Resort, east wing"
+  },
+  "5a0ea79b86f7741d4a35298e": {
+    "maps": [
+      "Shoreline"
+    ],
+    "location": "Resort, west wing"
+  },
+  "5a0eb38b86f774153b320eb0": {
+    "maps": [
+      "Shoreline"
+    ],
+    "location": "Villas"
+  },
+  "5a0eb6ac86f7743124037a28": {
+    "maps": [
+      "Shoreline"
+    ],
+    "location": "Cottages"
+  },
+  "5a0ec6d286f7742c0b518fb5": {
+    "maps": [
+      "Shoreline"
+    ],
+    "location": "Resort, west wing"
+  },
+  "5a0ec70e86f7742c0b518fba": {
+    "maps": [
+      "Shoreline"
+    ],
+    "location": "Resort, west wing"
+  },
+  "5a0ee30786f774023b6ee08f": {
+    "maps": [
+      "Shoreline"
+    ],
+    "location": "Resort, west wing"
+  },
+  "5a0ee34586f774023b6ee092": {
+    "maps": [
+      "Shoreline"
+    ],
+    "location": "Resort, west wing"
+  },
+  "5a0ee37f86f774023657a86f": {
+    "maps": [
+      "Shoreline"
+    ],
+    "location": "Resort, west wing"
+  },
+  "5a0ee4b586f7743698200d22": {
+    "maps": [
+      "Shoreline"
+    ],
+    "location": "Resort, east wing"
+  },
+  "5a0ee62286f774369454a7ac": {
+    "maps": [
+      "Shoreline"
+    ],
+    "location": "Resort, east wing"
+  },
+  "5a0ee72c86f77436955d3435": {
+    "maps": [
+      "Shoreline"
+    ],
+    "location": "Resort, east wing"
+  },
+  "5a0ee76686f7743698200d5c": {
+    "maps": [
+      "Shoreline"
+    ],
+    "location": "Resort, east wing"
+  },
+  "5a0eeb1a86f774688b70aa5c": {
+    "maps": [
+      "Shoreline"
+    ],
+    "location": "Resort, west wing"
+  },
+  "5a0eeb8e86f77461257ed71a": {
+    "maps": [
+      "Shoreline"
+    ],
+    "location": "Resort, west wing"
+  },
+  "5a0eebed86f77461230ddb3d": {
+    "maps": [
+      "Shoreline"
+    ],
+    "location": "Resort, west wing"
+  },
+  "5a0eec9686f77402ac5c39f2": {
+    "maps": [
+      "Shoreline"
+    ],
+    "location": "Resort, east wing"
+  },
+  "5a0eecf686f7740350630097": {
+    "maps": [
+      "Shoreline"
+    ],
+    "location": "Resort, east wing"
+  },
+  "5a0eed4386f77405112912aa": {
+    "maps": [
+      "Shoreline"
+    ],
+    "location": "Resort, east wing"
+  },
+  "5a0eedb386f77403506300be": {
+    "maps": [
+      "Shoreline"
+    ],
+    "location": "Resort, east wing"
+  },
+  "5a0eee1486f77402aa773226": {
+    "maps": [
+      "Shoreline"
+    ],
+    "location": "Resort, east wing"
+  },
+  "5a0eff2986f7741fd654e684": {
+    "maps": [
+      "Shoreline"
+    ],
+    "location": "Resort, west wing"
+  },
+  "5a0f006986f7741ffd2fe484": {
+    "maps": [
+      "Shoreline"
+    ],
+    "location": "No lock"
+  },
+  "5a0f045e86f7745b0f0d0e42": {
+    "maps": [
+      "Shoreline"
+    ],
+    "location": "No lock"
+  },
+  "5a0f068686f7745b0d4ea242": {
+    "maps": [
+      "Shoreline"
+    ],
+    "location": "Cottages"
+  },
+  "5a0f075686f7745bcc42ee12": {
+    "maps": [],
+    "location": "No lock"
+  },
+  "5a0f08bc86f77478f33b84c2": {
+    "maps": [
+      "Shoreline"
+    ],
+    "location": "Resort, administration"
+  },
+  "5a0f0f5886f7741c4e32a472": {
+    "maps": [
+      "Shoreline"
+    ],
+    "location": "Resort, administration"
+  },
+  "5a13ee1986f774794d4c14cd": {
+    "maps": [
+      "Shoreline"
+    ],
+    "location": "Resort, west wing"
+  },
+  "5a13eebd86f7746fd639aa93": {
+    "maps": [
+      "Shoreline"
+    ],
+    "location": "Resort, west wing"
+  },
+  "5a13ef0686f7746e5a411744": {
+    "maps": [
+      "Shoreline"
+    ],
+    "location": "Resort, west wing"
+  },
+  "5a13ef7e86f7741290491063": {
+    "maps": [
+      "Shoreline"
+    ],
+    "location": "Resort, west wing"
+  },
+  "5a13f24186f77410e57c5626": {
+    "maps": [
+      "Shoreline"
+    ],
+    "location": "Resort, east wing"
+  },
+  "5a13f35286f77413ef1436b0": {
+    "maps": [
+      "Shoreline"
+    ],
+    "location": "Resort, east wing"
+  },
+  "5a13f46386f7741dd7384b04": {
+    "maps": [
+      "Shoreline"
+    ],
+    "location": "Resort, west wing"
+  },
+  "5a144bdb86f7741d374bbde0": {
+    "maps": [
+      "Shoreline"
+    ],
+    "location": "Resort, east wing"
+  },
+  "5a144dfd86f77445cb5a0982": {
+    "maps": [
+      "Shoreline"
+    ],
+    "location": "Resort, west wing"
+  },
+  "5a1452ee86f7746f33111763": {
+    "maps": [
+      "Shoreline"
+    ],
+    "location": "Resort, west wing"
+  },
+  "5a145d4786f7744cbb6f4a12": {
+    "maps": [
+      "Shoreline"
+    ],
+    "location": "Resort, east wing"
+  },
+  "5a145d7b86f7744cbb6f4a13": {
+    "maps": [
+      "Shoreline"
+    ],
+    "location": "Resort, east wing"
+  },
+  "5a145ebb86f77458f1796f05": {
+    "maps": [
+      "Shoreline"
+    ],
+    "location": "Resort, east wing"
+  },
+  "5ad5ccd186f774446d5706e9": {
+    "maps": [
+      "Interchange"
+    ],
+    "location": "OLI"
+  },
+  "5ad5cfbd86f7742c825d6104": {
+    "maps": [
+      "Interchange"
+    ],
+    "location": "OLI"
+  },
+  "5ad5d20586f77449be26d877": {
+    "maps": [
+      "Interchange"
+    ],
+    "location": "OLI"
+  },
+  "5ad5d49886f77455f9731921": {
+    "maps": [
+      "Interchange"
+    ],
+    "location": "Power substation"
+  },
+  "5ad5d64486f774079b080af8": {
+    "maps": [
+      "Interchange"
+    ],
+    "location": "Mall"
+  },
+  "5ad5d7d286f77450166e0a89": {
+    "maps": [
+      "Interchange"
+    ],
+    "location": "Kiba Arms"
+  },
+  "5ad5db3786f7743568421cce": {
+    "maps": [
+      "Interchange"
+    ],
+    "location": "Mall, first floor"
+  },
+  "5ad7217186f7746744498875": {
+    "maps": [
+      "Interchange"
+    ],
+    "location": "OLI"
+  },
+  "5ad7242b86f7740a6a3abd43": {
+    "maps": [
+      "Interchange"
+    ],
+    "location": "IDEA and NecrusPharm"
+  },
+  "5ad7247386f7747487619dc3": {
+    "maps": [
+      "Interchange"
+    ],
+    "location": "Goshan"
+  },
+  "5addaffe86f77470b455f900": {
+    "maps": [
+      "Interchange"
+    ],
+    "location": "Kiba Arms"
+  },
+  "5c1d0c5f86f7744bb2683cf0": {
+    "maps": [
+      "The Lab"
+    ],
+    "location": "Level 1, G11"
+  },
+  "5c1d0d6d86f7744bb2683e1f": {
+    "maps": [
+      "The Lab"
+    ],
+    "location": "Level 2"
+  },
+  "5c1d0dc586f7744baf2e7b79": {
+    "maps": [
+      "The Lab"
+    ],
+    "location": "Level 2, G22"
+  },
+  "5c1d0efb86f7744baf2e7b7b": {
+    "maps": [
+      "The Lab"
+    ],
+    "location": "Level 2, R23"
+  },
+  "5c1d0f4986f7744bb01837fa": {
+    "maps": [
+      "The Lab"
+    ],
+    "location": "G12 and R22"
+  },
+  "5c1e2a1e86f77431ea0ea84c": {
+    "maps": [
+      "The Lab"
+    ],
+    "location": "Level 2, O21"
+  },
+  "5c1e2d1f86f77431e9280bee": {
+    "maps": [
+      "The Lab"
+    ],
+    "location": "Level 1, O11"
+  },
+  "5c1e495a86f7743109743dfb": {
+    "maps": [
+      "The Lab"
+    ],
+    "location": "Level 2, R23"
+  },
+  "5c1f79a086f7746ed066fb8f": {
+    "maps": [
+      "The Lab"
+    ],
+    "location": "Level 2, R23"
+  },
+  "5c94bbff86f7747ee735c08f": {
+    "maps": [
+      "The Lab"
+    ],
+    "location": "Raid access"
+  },
+  "5d08d21286f774736e7c94c3": {
+    "maps": [
+      "Woods"
+    ],
+    "location": "Sawmill"
+  },
+  "5d80c60f86f77440373c4ece": {
+    "maps": [
+      "Reserve"
+    ],
+    "location": "Black Pawn"
+  },
+  "5d80c62a86f7744036212b3f": {
+    "maps": [
+      "Reserve"
+    ],
+    "location": "Security barracks"
+  },
+  "5d80c66d86f774405611c7d6": {
+    "maps": [
+      "Reserve"
+    ],
+    "location": "North-west barracks"
+  },
+  "5d80c6c586f77440351beef1": {
+    "maps": [
+      "Reserve"
+    ],
+    "location": "East barracks (pawn)"
+  },
+  "5d80c6fc86f774403a401e3c": {
+    "maps": [
+      "Reserve"
+    ],
+    "location": "East barracks (pawn)"
+  },
+  "5d80c78786f774403a401e3e": {
+    "maps": [
+      "Reserve"
+    ],
+    "location": "School (Black Bishop)"
+  },
+  "5d80c88d86f77440556dbf07": {
+    "maps": [
+      "Reserve"
+    ],
+    "location": "School (Black Bishop)"
+  },
+  "5d80c8f586f77440373c4ed0": {
+    "maps": [
+      "Reserve"
+    ],
+    "location": "King"
+  },
+  "5d80c93086f7744036212b41": {
+    "maps": [
+      "Reserve"
+    ],
+    "location": "Black Knight"
+  },
+  "5d80c95986f77440351beef3": {
+    "maps": [
+      "Reserve"
+    ],
+    "location": "Repair area"
+  },
+  "5d80ca9086f774403a401e40": {
+    "maps": [
+      "Reserve"
+    ],
+    "location": "Black Knight"
+  },
+  "5d80cab086f77440535be201": {
+    "maps": [
+      "Reserve"
+    ],
+    "location": "White Knight"
+  },
+  "5d80cb3886f77440556dbf09": {
+    "maps": [
+      "Reserve"
+    ],
+    "location": "Storage bunkers"
+  },
+  "5d80cb5686f77440545d1286": {
+    "maps": [
+      "Reserve"
+    ],
+    "location": "Storage bunkers"
+  },
+  "5d80cb8786f774405611c7d9": {
+    "maps": [
+      "Reserve"
+    ],
+    "location": "No lock"
+  },
+  "5d80cbd886f77470855c26c2": {
+    "maps": [
+      "Reserve"
+    ],
+    "location": "White Knight"
+  },
+  "5d80ccac86f77470841ff452": {
+    "maps": [
+      "Reserve"
+    ],
+    "location": "South barracks (pawn)"
+  },
+  "5d80ccdd86f77474f7575e02": {
+    "maps": [
+      "Reserve"
+    ],
+    "location": "White Pawn"
+  },
+  "5d80cd1a86f77402aa362f42": {
+    "maps": [
+      "Reserve"
+    ],
+    "location": "East barracks (pawn)"
+  },
+  "5d8e0db586f7744450412a42": {
+    "maps": [
+      "Reserve"
+    ],
+    "location": "Radar station (Queen)"
+  },
+  "5d8e0e0e86f774321140eb56": {
+    "maps": [
+      "Reserve"
+    ],
+    "location": "Radar tower guard house"
+  },
+  "5d8e15b686f774445103b190": {
+    "maps": [
+      "Shoreline"
+    ],
+    "location": "Power station"
+  },
+  "5d8e3ecc86f774414c78d05e": {
+    "maps": [
+      "Reserve"
+    ],
+    "location": "King"
+  },
+  "5d947d3886f774447b415893": {
+    "maps": [
+      "Reserve"
+    ],
+    "location": "Hospital (White Bishop)"
+  },
+  "5d947d4e86f774447b415895": {
+    "maps": [
+      "Reserve"
+    ],
+    "location": "Hospital (White Bishop)"
+  },
+  "5d95d6be86f77424444eb3a7": {
+    "maps": [
+      "Reserve"
+    ],
+    "location": "Storage bunkers"
+  },
+  "5d95d6fa86f77424484aa5e9": {
+    "maps": [
+      "Reserve"
+    ],
+    "location": "Storage bunkers"
+  },
+  "5d9f1fa686f774726974a992": {
+    "maps": [
+      "Reserve"
+    ],
+    "location": "Repair warehouses"
+  },
+  "5da46e3886f774653b7a83fe": {
+    "maps": [
+      "Reserve"
+    ],
+    "location": "Radar station (Queen)"
+  },
+  "5da5cdcd86f774529238fb9b": {
+    "maps": [
+      "Reserve"
+    ],
+    "location": "King"
+  },
+  "5da743f586f7744014504f72": {
+    "maps": [
+      "Customs"
+    ],
+    "location": "Warehouse 6"
+  },
+  "5e42c71586f7747f245e1343": {
+    "maps": [
+      "Interchange"
+    ],
+    "location": "Mall, second floor"
+  },
+  "5e42c81886f7742a01529f57": {
+    "maps": [
+      "Interchange"
+    ],
+    "location": "Mall, second floor"
+  },
+  "5e42c83786f7742a021fdf3c": {
+    "maps": [
+      "Interchange"
+    ],
+    "location": "Container lot"
+  },
+  "5ede7a8229445733cb4c18e2": {
+    "maps": [
+      "Reserve"
+    ],
+    "location": "Bunker, command area"
+  },
+  "5ede7b0c6d23e5473e6e8c66": {
+    "maps": [
+      "Reserve"
+    ],
+    "location": "White Queen"
+  },
+  "5efde6b4f5448336730dbd61": {
+    "maps": [
+      "The Lab"
+    ],
+    "location": "Level 2"
+  },
+  "5eff09cd30a7dc22fd1ddfed": {
+    "maps": [
+      "Shoreline"
+    ],
+    "location": "Resort, east wing"
+  },
+  "61a64428a8c6aa1b795f0ba1": {
+    "maps": [
+      "Lighthouse"
+    ],
+    "location": "Main road"
+  },
+  "61a6444b8c141d68246e2d2f": {
+    "maps": [
+      "Lighthouse"
+    ],
+    "location": "Hillside house"
+  },
+  "61a6446f4b5f8b70f451b166": {
+    "maps": [
+      "Lighthouse"
+    ],
+    "location": "Roadside cottages"
+  },
+  "61a64492ba05ef10d62adcc1": {
+    "maps": [
+      "Lighthouse"
+    ],
+    "location": "Water treatment plant"
+  },
+  "61aa5aed32a4743c3453d319": {
+    "maps": [
+      "Lighthouse"
+    ],
+    "location": "Road west of the plant"
+  },
+  "61aa5b518f5e7a39b41416e2": {
+    "maps": [
+      "Lighthouse"
+    ],
+    "location": "West parking lot"
+  },
+  "61aa5b7db225ac1ead7957c1": {
+    "maps": [
+      "Lighthouse"
+    ],
+    "location": "Blue chalet"
+  },
+  "61aa5ba8018e9821b7368da9": {
+    "maps": [
+      "Lighthouse"
+    ],
+    "location": "Blue chalet"
+  },
+  "61aa81fcb225ac1ead7957c3": {
+    "maps": [
+      "Lighthouse"
+    ],
+    "location": "Water treatment plant"
+  },
+  "62987c658081af308d7558c6": {
+    "maps": [
+      "Lighthouse"
+    ],
+    "location": "Lightkeeper's island"
+  },
+  "62987cb98081af308d7558c8": {
+    "maps": [
+      "Lighthouse"
+    ],
+    "location": "Lightkeeper's island"
+  },
+  "62987da96188c076bc0d8c51": {
+    "maps": [
+      "Lighthouse"
+    ],
+    "location": "Water treatment plant"
+  },
+  "62987dfc402c7f69bf010923": {
+    "maps": [
+      "Lighthouse"
+    ],
+    "location": "Water treatment plant"
+  },
+  "62987e26a77ec735f90a2995": {
+    "maps": [
+      "Lighthouse"
+    ],
+    "location": "Water treatment plant"
+  },
+  "62a09ec84f842e1bd12da3f2": {
+    "maps": [],
+    "location": "Collector item"
+  },
+  "62a9cb937377a65d7b070cef": {
+    "maps": [
+      "Lighthouse"
+    ],
+    "location": "Water treatment plant"
+  },
+  "6391fcf5744e45201147080f": {
+    "maps": [
+      "Streets of Tarkov"
+    ],
+    "location": "No lock"
+  },
+  "6398fd8ad3de3849057f5128": {
+    "maps": [
+      "Streets of Tarkov"
+    ],
+    "location": "Cinema"
+  },
+  "63a39667c9b3aa4b61683e98": {
+    "maps": [
+      "Streets of Tarkov"
+    ],
+    "location": "Financial institution"
+  },
+  "63a397d3af870e651d58e65b": {
+    "maps": [
+      "Streets of Tarkov"
+    ],
+    "location": "LexOs dealership"
+  },
+  "63a399193901f439517cafb6": {
+    "maps": [
+      "Streets of Tarkov"
+    ],
+    "location": "LexOs dealership"
+  },
+  "63a39c69af870e651d58e6aa": {
+    "maps": [
+      "Streets of Tarkov"
+    ],
+    "location": "Sparja store"
+  },
+  "63a39c7964283b5e9c56b280": {
+    "maps": [
+      "Streets of Tarkov"
+    ],
+    "location": "Concordia"
+  },
+  "63a39cb1c9b3aa4b61683ee2": {
+    "maps": [
+      "Streets of Tarkov"
+    ],
+    "location": "Construction site"
+  },
+  "63a39ce4cd6db0635c1975fa": {
+    "maps": [
+      "Streets of Tarkov"
+    ],
+    "location": "Aspect building"
+  },
+  "63a39ddda3a2b32b5f6e007a": {
+    "maps": [
+      "Streets of Tarkov"
+    ],
+    "location": "City apartment"
+  },
+  "63a39df18a56922e82001f25": {
+    "maps": [
+      "Streets of Tarkov"
+    ],
+    "location": "Zmeisky 5"
+  },
+  "63a39dfe3901f439517cafba": {
+    "maps": [
+      "Streets of Tarkov"
+    ],
+    "location": "Zmeisky 3"
+  },
+  "63a39e1d234195315d4020bd": {
+    "maps": [
+      "Streets of Tarkov"
+    ],
+    "location": "Primorsky 46-48"
+  },
+  "63a39e49cd6db0635c1975fc": {
+    "maps": [
+      "Streets of Tarkov"
+    ],
+    "location": "Zmeisky 3a"
+  },
+  "63a39e5b234195315d4020bf": {
+    "maps": [
+      "Streets of Tarkov"
+    ],
+    "location": "Housing office"
+  },
+  "63a39e6acd6db0635c1975fe": {
+    "maps": [
+      "Streets of Tarkov"
+    ],
+    "location": "Housing office"
+  },
+  "63a39f08cd6db0635c197600": {
+    "maps": [
+      "Streets of Tarkov"
+    ],
+    "location": "Pinewood hotel"
+  },
+  "63a39f18c2d53c2c6839c1d3": {
+    "maps": [
+      "Streets of Tarkov"
+    ],
+    "location": "Pinewood hotel"
+  },
+  "63a39f6e64283b5e9c56b289": {
+    "maps": [
+      "Streets of Tarkov"
+    ],
+    "location": "Chekannaya 15"
+  },
+  "63a39fc0af870e651d58e6ae": {
+    "maps": [
+      "Streets of Tarkov"
+    ],
+    "location": "Chekannaya 15"
+  },
+  "63a39fd1c9b3aa4b61683efb": {
+    "maps": [
+      "Streets of Tarkov"
+    ],
+    "location": "Chekannaya 15"
+  },
+  "63a39fdf1e21260da44a0256": {
+    "maps": [
+      "Streets of Tarkov"
+    ],
+    "location": "LexOs dealership"
+  },
+  "63a3a93f8a56922e82001f5d": {
+    "maps": [
+      "Streets of Tarkov"
+    ],
+    "location": "Abandoned factory"
+  },
+  "63a71e781031ac76fe773c7d": {
+    "maps": [
+      "Streets of Tarkov"
+    ],
+    "location": "Concordia"
+  },
+  "63a71e86b7f4570d3a293169": {
+    "maps": [
+      "Streets of Tarkov"
+    ],
+    "location": "Concordia"
+  },
+  "63a71e922b25f7513905ca20": {
+    "maps": [
+      "Streets of Tarkov"
+    ],
+    "location": "Concordia"
+  },
+  "63a71eb5b7f4570d3a29316b": {
+    "maps": [
+      "Streets of Tarkov"
+    ],
+    "location": "Primorsky 48"
+  },
+  "63a71ed21031ac76fe773c7f": {
+    "maps": [
+      "Streets of Tarkov"
+    ],
+    "location": "Financial institution"
+  },
+  "64ccc1d4a0f13c24561edf27": {
+    "maps": [
+      "Streets of Tarkov"
+    ],
+    "location": "Concordia"
+  },
+  "64ccc1ec1779ad6ba200a137": {
+    "maps": [
+      "Streets of Tarkov"
+    ],
+    "location": "Concordia"
+  },
+  "64ccc1f4ff54fb38131acf27": {
+    "maps": [
+      "Streets of Tarkov"
+    ],
+    "location": "Concordia"
+  },
+  "64ccc1fe088064307e14a6f7": {
+    "maps": [
+      "Streets of Tarkov"
+    ],
+    "location": "Beluga restaurant"
+  },
+  "64ccc206793ca11c8f450a38": {
+    "maps": [
+      "Streets of Tarkov"
+    ],
+    "location": "TerraGroup security post"
+  },
+  "64ccc2111779ad6ba200a139": {
+    "maps": [
+      "Streets of Tarkov"
+    ],
+    "location": "Tarbank"
+  },
+  "64ccc246ff54fb38131acf29": {
+    "maps": [
+      "Streets of Tarkov"
+    ],
+    "location": "Polyclinic 69"
+  },
+  "64ccc24de61ea448b507d34d": {
+    "maps": [
+      "Streets of Tarkov"
+    ],
+    "location": "TerraGroup security post"
+  },
+  "64ccc25f95763a1ae376e447": {
+    "maps": [
+      "Streets of Tarkov"
+    ],
+    "location": "Chekannaya 13"
+  },
+  "64ccc268c41e91416064ebc7": {
+    "maps": [
+      "Streets of Tarkov"
+    ],
+    "location": "School 30"
+  },
+  "64ce572331dd890873175115": {
+    "maps": [
+      "Streets of Tarkov"
+    ],
+    "location": "Aspect building"
+  },
+  "64d4b23dc1b37504b41ac2b6": {
+    "maps": [
+      "Streets of Tarkov"
+    ],
+    "location": "Klimova 16A"
+  },
+  "6581998038c79576a2569e11": {
+    "maps": [
+      "Ground Zero"
+    ],
+    "location": "Tarbank"
+  },
+  "658199972dc4e60f6d556a2f": {
+    "maps": [
+      "Ground Zero"
+    ],
+    "location": "Underground parking"
+  },
+  "658199a0490414548c0fa83b": {
+    "maps": [
+      "Ground Zero"
+    ],
+    "location": "Horse restaurant"
+  },
+  "658199aa38c79576a2569e13": {
+    "maps": [
+      "Ground Zero"
+    ],
+    "location": "TerraGroup building"
+  },
+  "6582dbe43a2e5248357dbe9a": {
+    "maps": [
+      "Streets of Tarkov"
+    ],
+    "location": "Zmeisky 6"
+  },
+  "6582dbf0b8d7830efc45016f": {
+    "maps": [
+      "Streets of Tarkov"
+    ],
+    "location": "Malevicha 5"
+  },
+  "6582dc4b6ba9e979af6b79f4": {
+    "maps": [
+      "Streets of Tarkov"
+    ],
+    "location": "MVD academy"
+  },
+  "6582dc5740562727a654ebb1": {
+    "maps": [
+      "Streets of Tarkov"
+    ],
+    "location": "Real estate agency"
+  },
+  "6582dc63cafcd9485374dbc5": {
+    "maps": [
+      "Streets of Tarkov",
+      "Ground Zero"
+    ],
+    "location": "Unity Credit Bank"
+  },
+  "66265d7be65f224b2e17c6aa": {
+    "maps": [
+      "Lighthouse"
+    ],
+    "location": "Blue chalet"
+  },
+  "664d3db6db5dea2bad286955": {
+    "maps": [
+      "Woods"
+    ],
+    "location": "Eastern village"
+  },
+  "664d3dd590294949fe2d81b7": {
+    "maps": [
+      "Interchange"
+    ],
+    "location": "Power station"
+  },
+  "664d3ddfdda2e85aca370d75": {
+    "maps": [
+      "Shoreline"
+    ],
+    "location": "Power station"
+  },
+  "664d3de85f2355673b09aed5": {
+    "maps": [
+      "Lighthouse"
+    ],
+    "location": "Village"
+  },
+  "664d4b0103ef2c61246afb56": {
+    "maps": [
+      "Customs"
+    ],
+    "location": "Three-story dorms"
+  },
+  "66acd6702b17692df20144c0": {
+    "maps": [
+      "Factory"
+    ],
+    "location": "Underground"
+  },
+  "6711039f9e648049e50b3307": {
+    "maps": [
+      "The Lab"
+    ],
+    "location": "Containment block"
+  },
+  "6761a6ccd9bbb27ad703c48a": {
+    "maps": [
+      "Woods"
+    ],
+    "location": "Train depot"
+  },
+  "6761a6f90575f25e020816a4": {
+    "maps": [
+      "Customs"
+    ],
+    "location": "Boiler building"
+  },
+  "678fa929819ddc4c350c0317": {
+    "maps": [
+      "The Labyrinth"
+    ],
+    "location": "Upper floor"
+  },
+  "679b9716597ba2ed120c3d3f": {
+    "maps": [
+      "Shoreline"
+    ],
+    "location": "Resort, basement"
+  },
+  "679b9819a2f2dd4da9023512": {
+    "maps": [
+      "The Labyrinth"
+    ],
+    "location": "Raid access"
+  },
+  "679baa2c61f588ae2b062a24": {
+    "maps": [
+      "The Labyrinth"
+    ],
+    "location": "Spawn chamber 1"
+  },
+  "679baa4f59b8961f370dd683": {
+    "maps": [
+      "The Labyrinth"
+    ],
+    "location": "Spawn chamber 2"
+  },
+  "679baa5a59b8961f370dd685": {
+    "maps": [
+      "The Labyrinth"
+    ],
+    "location": "Spawn chamber 3"
+  },
+  "679baa9091966fe40408f149": {
+    "maps": [
+      "The Labyrinth"
+    ],
+    "location": "Spawn chamber 4"
+  },
+  "679baace4e9ca6b3d80586b2": {
+    "maps": [
+      "The Labyrinth"
+    ],
+    "location": "Observation room"
+  },
+  "679baae891966fe40408f14c": {
+    "maps": [
+      "The Labyrinth"
+    ],
+    "location": "Torture room"
+  },
+  "679bab714e9ca6b3d80586b4": {
+    "maps": [
+      "The Labyrinth"
+    ],
+    "location": "Corpse room"
+  },
+  "679bac1d61f588ae2b062a26": {
+    "maps": [
+      "The Labyrinth"
+    ],
+    "location": "Labyrinth room"
+  },
+  "67ab3d4b83869afd170fdd3f": {
+    "maps": [
+      "The Labyrinth"
+    ],
+    "location": "Spawn chamber 3"
+  },
+  "67bdea8667098e658f064695": {
+    "maps": [
+      "Terminal"
+    ],
+    "location": "The Ticket"
+  },
+  "67bdf04d66ca1d79a2024637": {
+    "maps": [
+      "Terminal",
+      "Shoreline"
+    ],
+    "location": "Shoreline intercom"
+  },
+  "67bdf0e67c1ef7a648043531": {
+    "maps": [
+      "The Lab"
+    ],
+    "location": "The Ticket"
+  },
+  "67c031b79320f644db06f456": {
+    "maps": [
+      "Terminal"
+    ],
+    "location": "The Ticket"
+  },
+  "67c033fd0610e91bea056998": {
+    "maps": [
+      "Terminal"
+    ],
+    "location": "Raid access"
+  },
+  "67c04a6f9152fbdfa306cc66": {
+    "maps": [
+      "Terminal"
+    ],
+    "location": "Raid access"
+  },
+  "67c04dac9320f644db06f45c": {
+    "maps": [
+      "Terminal"
+    ],
+    "location": "Raid access"
+  },
+  "67e183377c6c2011970f3149": {
+    "maps": [
+      "The Labyrinth"
+    ],
+    "location": "Exit"
+  },
+  "67ee7680562d5057e60ccc3a": {
+    "maps": [
+      "Streets of Tarkov"
+    ],
+    "location": "Cardinal"
+  },
+  "6866ad3853330f9b83064cf9": {
+    "maps": [
+      "Terminal"
+    ],
+    "location": "Administration building"
+  },
+  "6866adbe09b973bf45094339": {
+    "maps": [
+      "Terminal"
+    ],
+    "location": "Pier"
+  },
+  "68a4b745b63e97cc5a056a07": {
+    "maps": [
+      "Terminal"
+    ],
+    "location": "Armory"
+  },
+  "68c14b734a7e0bada00f8fd4": {
+    "maps": [
+      "Streets of Tarkov"
+    ],
+    "location": "Cardinal"
+  },
+  "68c165f1903341d88b092b2a": {
+    "maps": [
+      "Streets of Tarkov"
+    ],
+    "location": "Cardinal"
+  },
+  "68cc09872bdcc15c010c2668": {
+    "maps": [
+      "Interchange"
+    ],
+    "location": "Power station"
+  },
+  "68e63b56ad8cba49190ea529": {
+    "maps": [
+      "Streets of Tarkov"
+    ],
+    "location": "Post office"
+  },
+  "68e7d904aded99fd1a0624f2": {
+    "maps": [
+      "Streets of Tarkov"
+    ],
+    "location": "No lock"
+  },
+  "68e7d984308332889e0b5e71": {
+    "maps": [
+      "Streets of Tarkov"
+    ],
+    "location": "No lock"
+  },
+  "68e95d71a3d110355b03e529": {
+    "maps": [
+      "Streets of Tarkov"
+    ],
+    "location": "Klimova 14A"
+  },
+  "68e95f4fa4a577e907015787": {
+    "maps": [
+      "Customs"
+    ],
+    "location": "Reshala's bunkhouse"
+  },
+  "68e960db934bf7b02d005dab": {
+    "maps": [
+      "Streets of Tarkov"
+    ],
+    "location": "Zmeisky 3"
+  },
+  "68e96180901b9b10270f1eed": {
+    "maps": [
+      "Streets of Tarkov"
+    ],
+    "location": "Old apartments"
+  },
+  "68e9654d72488961110dbf69": {
+    "maps": [
+      "Reserve"
+    ],
+    "location": "Bunker, command area"
+  },
+  "6939948dc2ceb9acd7082eb2": {
+    "maps": [
+      "Woods"
+    ],
+    "location": "Train depot"
+  },
+  "69bb3e54d6c67f6265004ab9": {
+    "maps": [
+      "Icebreaker"
+    ],
+    "location": "Level 0"
+  },
+  "69bb3ec9f609db77390b0e1a": {
+    "maps": [
+      "Icebreaker"
+    ],
+    "location": "Crew quarters"
+  },
+  "69bb3f278af9f360ee010a7a": {
+    "maps": [
+      "Icebreaker"
+    ],
+    "location": "Level 7"
+  },
+  "69bb3f7df94327bc0f0230c9": {
+    "maps": [
+      "Icebreaker"
+    ],
+    "location": "Level 1"
+  },
+  "6a33c17933cff6b88c08902e": {
+    "maps": [
+      "The Lab"
+    ],
+    "location": "Level 1"
+  },
+  "6a8d581fe74010bf70069d83": {
+    "maps": [
+      "Lighthouse"
+    ],
+    "location": "Lightkeeper's island"
+  },
+  "6aa2f6565d82e97ee9076820": {
+    "maps": [
+      "Customs"
+    ],
+    "location": "Scav base"
+  },
+  "6aa2f73005eae7bedb0ad83e": {
+    "maps": [
+      "Customs"
+    ],
+    "location": "Crane yard"
+  },
+  "5671446a4bdc2d97058b4569": {
+    "maps": [],
+    "location": ""
+  },
+  "57518f7724597720a31c09ab": {
+    "maps": [],
+    "location": ""
+  },
+  "57518fd424597720c85dbaaa": {
+    "maps": [],
+    "location": ""
+  },
+  "5751916f24597720a27126df": {
+    "maps": [],
+    "location": ""
+  },
+  "5751961824597720a31c09ac": {
+    "maps": [],
+    "location": ""
+  },
+  "590de4a286f77423d9312a32": {
+    "maps": [],
+    "location": ""
+  },
+  "590de52486f774226a0c24c2": {
+    "maps": [],
+    "location": ""
+  },
+  "63a39e0f64283b5e9c56b282": {
+    "maps": [],
+    "location": ""
+  },
+  "63a71f1a0aa9fb29da61c537": {
+    "maps": [],
+    "location": ""
+  },
+  "63a71f3b0aa9fb29da61c539": {
+    "maps": [],
+    "location": ""
+  }
+}

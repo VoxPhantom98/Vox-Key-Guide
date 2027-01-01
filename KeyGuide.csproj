@@ -2,7 +2,7 @@
   <PropertyGroup>
     <TargetFramework>net10.0</TargetFramework>
     <AssemblyName>Vox.KeyGuide</AssemblyName>
-    <Version>0.3.4</Version>
+    <Version>0.4.3</Version>
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
     <SPTDirectory Condition="'$(SPTDirectory)' == ''">D:\Tarkov server 5.0</SPTDirectory>

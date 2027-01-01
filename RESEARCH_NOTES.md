@@ -74,6 +74,12 @@ references are credited above. Vox Key Guide is independent and is not endorsed 
 
 ## Validation and limits
 
+The 0.4.0 key context menu uses map/location facts from tools/tarkov101-keys-facts.json (https://tarkov101.com/keys).
+Build-KeyLocations.ps1 filters these against the local item database and adds unmapped local keys as empty records.
+The resulting 269 records contain 255 nonempty map entries. They are reference facts, not live door discovery.
+Related quests are looked up in quest-keys.json, preserving that database's coverage limits.
+The user tested the 0.4.0 popup and liked the 0.4.1 inline layout. Version 0.4.3 restores the popup by default, changes its controls to a single Close button, and offers the inline layout through an F12 setting. The user confirmed the revised controls and both display modes work in-game on SPT 5.0.1.
+
 The mod builds against the available SPT 5.0 IL2CPP references. Regression checks validate
 all bundled quest IDs and referenced item IDs/localized names, plus the specific corrections
 above. Database generation is reproducible from the included projections and local SPT data.

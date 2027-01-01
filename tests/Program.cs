@@ -74,3 +74,37 @@ Check(!HintVisibility.ShouldShow(true, true, true, false, true, false, true), "M
 Check(!HintVisibility.ShouldShow(true, true, false, true, true, true, true), "Dead players do not show hints");
 Check(!HintVisibility.ShouldShow(true, false, true, true, true, true, true), "Uninitialized panels do not show hints");
 Check(!HintVisibility.ShouldShow(true, true, true, true, false, true, true), "Unkeyed targets do not show hints");
+
+var locations = KeyInfoData.Load(Path.Combine(Path.GetDirectoryName(args[0])!, "key-locations.json"));
+Check(locations["5937ee6486f77408994ba448"].Maps.SequenceEqual(new[] { "Customs" }), "Machinery key maps to Customs");
+Check(locations["5c94bbff86f7747ee735c08f"].Maps.SequenceEqual(new[] { "The Lab" }), "Labs access card maps to The Lab");
+Check(locations["6582dc63cafcd9485374dbc5"].Maps.Length == 2, "Keys with multiple maps retain both locations");
+var infoText = KeyInfoData.Render("<key>", locations["5937ee6486f77408994ba448"],
+    data.Values.Where(q => q.Groups.Any(g => g.Keys.Contains("5937ee6486f77408994ba448"))));
+Check(infoText.Contains("Customs") && infoText.Contains("Background Check"), "Key popup links a map and related quest");
+Check(!infoText.Contains("<key>"), "Key popup escapes item names");
+var noLocation = KeyInfoData.Render("Unknown key", null, []);
+Check(noLocation.Contains("Not mapped yet") && noLocation.Contains("None listed"), "Unmapped keys and missing quest links remain explicit");
+var duplicateQuests = KeyInfoData.Render("Key", new KeyInfo { Maps = ["<map>"], Location = "<room>" },
+    [new QuestKeys { Name = "<quest>" }, new QuestKeys { Name = "<quest>" }]);
+Check(!duplicateQuests.Contains("<map>") && !duplicateQuests.Contains("<room>") && !duplicateQuests.Contains("<quest>"), "Location and quest text cannot inject rich text");
+Check(duplicateQuests.Split(" ").Length == 2, "Repeated quest references appear once");
+if (args.Length > 1)
+{
+    using var localItems = JsonDocument.Parse(File.ReadAllText(Path.Combine(args[1], "templates", "items.json")));
+    Check(locations.Keys.All(id => localItems.RootElement.TryGetProperty(id, out _)), "Every key info entry exists in the local item database");
+}
+Console.WriteLine($"Validated {locations.Count} key info entries ({locations.Values.Count(k => k.Maps.Length > 0)} with map data).");
+
+var inlineInfo = KeyInfoData.AppendDescription("Original item description", locations["5937ee6486f77408994ba448"],
+    [new QuestKeys { Name = "Background Check" }]);
+Check(inlineInfo.StartsWith("Original item description" + KeyInfoData.DescriptionMarker), "Inspect info preserves the original description");
+Check(KeyInfoData.AppendDescription(inlineInfo, locations["5937ee6486f77408994ba448"],
+    [new QuestKeys { Name = "Background Check" }]) == inlineInfo, "Inspect refresh does not duplicate key info");
+Check(KeyInfoData.StripDescription(inlineInfo) == "Original item description", "Disabling inspect info restores original text");
+var switchedInfo = KeyInfoData.AppendDescription(inlineInfo, locations["5c94bbff86f7747ee735c08f"], []);
+Check(switchedInfo.Contains("The Lab") && !switchedInfo.Contains("Customs") && !switchedInfo.Contains("Background Check"),
+    "Switching keys removes previous map and quest information");
+Check(KeyInfoData.StripDescription("Normal item") == "Normal item", "Non-key descriptions remain unchanged");
+Check(!KeyInfoData.AppendDescription("", new KeyInfo { Maps = ["<map>"], Location = "<room>" },
+    [new QuestKeys { Name = "<quest>" }]).Contains("<quest>"), "Inline key info escapes supplied text");

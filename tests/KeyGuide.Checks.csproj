@@ -8,5 +8,6 @@
   <ItemGroup>
     <Compile Include="..\src\QuestKeyData.cs" Link="QuestKeyData.cs" />
     <Compile Include="..\src\HintVisibility.cs" Link="HintVisibility.cs" />
+    <Compile Include="..\src\KeyInfoData.cs" Link="KeyInfoData.cs" />
   </ItemGroup>
 </Project>
